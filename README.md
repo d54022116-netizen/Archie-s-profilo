@@ -1,15 +1,21 @@
 # Archie-s-Profile
 
-This repository is a portfolio of projects and learning experiences created by Archie.
+This repository is a portfolio of projects and learning experiences expirenced/done by Archie.
 
 ## Projects and experience
+At age 10:
+- built my own computer
+- learnt the basics of coding
+- dived into the types of componants
+- Learnt how to  download programs on linux.
+
 
 At age 12, I:
 
 - Set up a local large language model on a Raspberry Pi 5 using Open WebUI and Ollama.
 - Set up and used two 3D printers.
 - Configured a Raspberry Pi 3B with Volumio, an audiophile music software platform.
-- Set up a local PC-based model with LM Studio, allowing other devices to use the PC's GPU.
+- Set up a local PC-based model with LM Studio that allowed me to run my own local ai.
 - Started teaching a friend about virtual machines, ISOs, Python, and PC components, including NPUs.
 
 ## Python programs

@@ -12,7 +12,7 @@ At age 10:
 
 At age 12, I:
 
-- Set up a local large language model on a Raspberry Pi 5 using Open WebUI and Ollama.
+- Set up a local large language model on my dad's Raspberry Pi 5 using Open WebUI and Ollama.
 - Set up and used two 3D printers.
 - Configured a Raspberry Pi 3B with Volumio, an audiophile music software platform.
 - Set up a local PC-based model with LM Studio that allowed me to run my own local ai.

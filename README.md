@@ -1,6 +1,23 @@
-# Archie-s-profilo
-This is a profolio sset up to show what i have made and done so far
-So far i have when 12:
-Set up an LLM On a raspberry pi 5 OPENWEBUI using and ollama and have set up 2 3d printers. I have also set up a Rassberry pi 3B with Volumio (an audiophile software free or paid). I have also learnt a bit of python so far, shown in the other uploaded files
-Set up an PC Local model using LM Studio, Able to be used on mutpple devices from the gpu in this pc
-i have also started teaching my friend about Virtual machines, ISOs, pyrthon, and the componatns in pcs including NPUs
+# Archie-s-Profile
+
+This repository is a portfolio of projects and learning experiences created by Archie.
+
+## Projects and experience
+
+At age 12, I:
+
+- Set up a local large language model on a Raspberry Pi 5 using Open WebUI and Ollama.
+- Set up and used two 3D printers.
+- Configured a Raspberry Pi 3B with Volumio, an audiophile music software platform.
+- Set up a local PC-based model with LM Studio, allowing other devices to use the PC's GPU.
+- Started teaching a friend about virtual machines, ISOs, Python, and PC components, including NPUs.
+
+## Python programs
+
+- **[Guess the number.py.py](Guess%20the%20number.py.py)** - Generates a random number from 1 to 100 and asks the player to guess it, with "too high" and "too low" hints.
+- **[My try at an algrorhythm.py](My%20try%20at%20an%20algrorhythm.py)** - A number-guessing program that guesses a number and uses the user's "higher" or "lower" responses.
+- **[Calc.py](Calc.py)** - A voice-enabled calculator that performs addition, subtraction, multiplication, or division and speaks the result.
+
+## Teaching
+
+- **[Part 1 of teaching.pdf](Part%201%20of%20teaching.pdf)** - PDF teaching material covering the basics of the topics above.

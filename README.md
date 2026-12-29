@@ -27,3 +27,7 @@ At age 12, I:
 ## Teaching
 
 - **[Part 1 of teaching.pdf](Part%201%20of%20teaching.pdf)** - PDF teaching material covering the basics of the topics above.
+
+## Current hardware :)
+-Pc (6750xt 12gb, 32gb of ddr4, 5600x)
+-rassberry pi 3b (1gb of ram)
